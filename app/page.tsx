@@ -47,7 +47,14 @@ const projects = [
     tagline: "Geospatial driver discovery & live tracking ecosystem",
     description:
       "Full-stack real-time ride-sharing architecture with separate rider and driver apps. Solves live geospatial driver matching using Redis GEO and WebSockets (STOMP), active driver management via Redis Sorted Sets, and continuous background GPS tracking with native Android Foreground Services and FCM.",
-    tech: ["Flutter", "Spring Boot", "Redis GEO", "WebSockets", "FCM", "Android Foreground Services"],
+    tech: [
+      "Flutter",
+      "Spring Boot",
+      "Redis GEO",
+      "WebSockets",
+      "FCM",
+      "Android Foreground Services",
+    ],
     url: "https://github.com/irajkumarr/Ride_Share_Apps",
     year: "2026",
   },
@@ -56,7 +63,16 @@ const projects = [
     tagline: "Automated certification & course payments",
     description:
       "Full-stack mobile learning ecosystem featuring course filtering, progress tracking, and automated PDF certificate generation. Integrated Stripe payments, FCM push notifications, Riverpod state management with optimistic pagination, and CI/CD via GitHub Actions and Fastlane.",
-    tech: ["Flutter", "Node.js", "Express.js", "MongoDB", "Riverpod", "Stripe", "FCM", "Fastlane"],
+    tech: [
+      "Flutter",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Riverpod",
+      "Stripe",
+      "FCM",
+      "Fastlane",
+    ],
     url: "https://github.com/irajkumarr/Learnify-ELearning-App",
     year: "2025",
   },
@@ -95,7 +111,14 @@ const projects = [
     tagline: "End-to-end mobile ordering & live status tracking",
     description:
       "Mobile ordering system with modular REST APIs for order processing, promotional logic, and ratings. Built complete product browsing, cart management, and JWT-authenticated user session checkout flows with Firebase Cloud Messaging order tracking.",
-    tech: ["Flutter", "Node.js", "Express.js", "MongoDB", "Firebase FCM", "JWT"],
+    tech: [
+      "Flutter",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Firebase FCM",
+      "JWT",
+    ],
     url: "https://github.com/irajkumarr/chulesi-foodDelivery-app-frontend",
     year: "2024",
   },
@@ -106,7 +129,7 @@ const experiences = [
     role: "Flutter Developer Intern",
     company: "DevanaSoft Pvt. Ltd.",
     location: "Kathmandu, Nepal (Onsite)",
-    period: "August 2026 — October 2026",
+    period: "August 2026 — November 2026",
     points: [
       "Developed features for a production networking application using Flutter, Clean Architecture, and BLoC/Cubit.",
       "Implemented local data persistence with Hive to keep core content accessible offline.",
@@ -128,7 +151,8 @@ const experiences = [
 
 const education = [
   {
-    degree: "Bachelor of Science in Computer Science and Information Technology (BSc. CSIT)",
+    degree:
+      "Bachelor of Science in Computer Science and Information Technology (BSc. CSIT)",
     institution: "Birendra Multiple Campus | Tribhuvan University",
     location: "Bharatpur, Chitwan",
     period: "2022 — Expected December 2026",
@@ -169,12 +193,7 @@ const skills = [
   },
   {
     category: "Databases",
-    items: [
-      "MongoDB",
-      "PostgreSQL",
-      "Redis",
-      "Firebase (Firestore)",
-    ],
+    items: ["MongoDB", "PostgreSQL", "Redis", "Firebase (Firestore)"],
   },
   {
     category: "DevOps & Tools",
@@ -258,10 +277,9 @@ export default function Home() {
               </p>
 
               <p className="text-sm sm:text-base leading-relaxed text-zinc-600 dark:text-zinc-300 pt-1">
-                Building production-ready cross-platform mobile applications with
-                Flutter, and scalable real-time backend systems using Spring Boot,
-                Node.js, Redis, and Clean Architecture. Completing B.Sc. CSIT at
-                Tribhuvan University.
+                Building production-ready cross-platform mobile applications
+                with Flutter and scalable, real-time backend systems using
+                Spring Boot, Node.js, Redis, and Clean Architecture.
               </p>
 
               {/* Pure Borderless Social Icons (Piyush Garg style) & Resume */}
@@ -457,7 +475,8 @@ export default function Home() {
 
             <div className="space-y-4">
               <p className="text-sm sm:text-base text-zinc-600 dark:text-zinc-300">
-                Feel free to reach out for engineering opportunities, technical discussions, or collaborations:
+                Feel free to reach out for engineering opportunities, technical
+                discussions, or collaborations:
               </p>
 
               <div className="flex flex-wrap items-center gap-4 sm:gap-8 pt-1 font-mono text-xs">
