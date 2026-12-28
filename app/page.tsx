@@ -5,7 +5,6 @@ import {
   Linkedin,
   Mail,
   Phone,
-  MapPin,
   FileDown,
   ExternalLink,
   ArrowUpRight,
@@ -98,7 +97,7 @@ const projects = [
     year: "2026",
   },
   {
-    title: "Job Portal Application (Rojgari)",
+    title: "Job Portal Application",
     tagline: "High-performance job discovery & applicant matching",
     description:
       "Flutter job portal app with a Node.js and MongoDB backend utilizing database compound indexing to speed up search. Features category and location-based job filtering, real-time push notifications, and Provider state management.",
@@ -128,7 +127,7 @@ const experiences = [
   {
     role: "Flutter Developer Intern",
     company: "DevanaSoft Pvt. Ltd.",
-    location: "Kathmandu, Nepal (Onsite)",
+    location: "Onsite",
     period: "August 2026 — November 2026",
     points: [
       "Developed features for a production networking application using Flutter, Clean Architecture, and BLoC/Cubit.",
@@ -137,14 +136,14 @@ const experiences = [
     ],
   },
   {
-    role: "Flutter Developer Intern",
+    role: "Part-Time Flutter Developer",
     company: "Supreme IT Solutions",
-    location: "Kathmandu, Nepal (Remote)",
+    location: "Remote",
     period: "December 2025 — April 2026",
     points: [
       "Developed cross-platform Flutter features for 3+ client applications using Clean Architecture and BLoC/Cubit.",
-      "Integrated REST APIs using Dio and implemented JWT-based authentication flows.",
-      "Collaborated with QA engineers and cross-functional team members to build features, resolve issues, and support releases.",
+      "Integrated REST APIs with Dio and implemented JWT-based authentication flows.",
+      "Collaborated remotely with QA engineers and team members to resolve issues and support releases.",
     ],
   },
 ];
@@ -155,7 +154,7 @@ const education = [
       "Bachelor of Science in Computer Science and Information Technology (BSc. CSIT)",
     institution: "Birendra Multiple Campus | Tribhuvan University",
     location: "Bharatpur, Chitwan",
-    period: "2022 — Expected December 2026",
+    period: "2022 — 2026",
     description:
       "Undergraduate computer science degree covering Data Structures & Algorithms, Distributed Systems, Software Engineering, Database Systems, and Network Architecture.",
   },
@@ -273,7 +272,7 @@ export default function Home() {
                 Raj Kumar Timalsina
               </h1>
               <p className="font-mono text-sm sm:text-base text-zinc-500 dark:text-zinc-400">
-                Full-Stack & Flutter Developer • Kathmandu / Hetauda, Nepal
+                Full-Stack & Flutter Developer
               </p>
 
               <p className="text-sm sm:text-base leading-relaxed text-zinc-600 dark:text-zinc-300 pt-1">
@@ -494,10 +493,6 @@ export default function Home() {
                   <Phone className="h-3.5 w-3.5 text-zinc-400" />
                   <span>+977 9765033186</span>
                 </a>
-                <span className="flex items-center gap-2 text-zinc-500 py-1">
-                  <MapPin className="h-3.5 w-3.5 text-zinc-400" />
-                  <span>Kathmandu / Hetauda, Nepal</span>
-                </span>
               </div>
             </div>
           </section>

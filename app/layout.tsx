@@ -111,12 +111,6 @@ export default function RootLayout({
         jobTitle: "Full-Stack & Flutter Developer",
         url: "https://timalsinarajkumar.com.np",
         image: "https://timalsinarajkumar.com.np/avatar-opt.webp",
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: "Kathmandu / Hetauda",
-          addressRegion: "Bagmati",
-          addressCountry: "NP",
-        },
         nationality: {
           "@type": "Country",
           name: "Nepal",
