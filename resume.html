@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raj_Kumar_Timalsina_Resume</title>
+    <style>
+      :root {
+        --text: #111111;
+        --muted: #333333;
+        --rule: #222222;
+        --link: #0b57d0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+        color: var(--text);
+        background: #f3f4f6;
+        line-height: 1.26;
+        font-size: 9.2pt;
+      }
+
+      .toolbar {
+        max-width: 8.5in;
+        margin: 16px auto 0;
+        padding: 10px 14px;
+        background: #ffffff;
+        border: 1px solid #d1d5db;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13px;
+        color: #374151;
+      }
+
+      .toolbar button {
+        background: #111827;
+        color: #ffffff;
+        border: none;
+        border-radius: 5px;
+        padding: 7px 14px;
+        font-size: 13px;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+
+      .toolbar button:hover {
+        background: #374151;
+      }
+
+      .page {
+        width: 8.5in;
+        min-height: 11in;
+        margin: 16px auto 32px;
+        padding: 0.36in 0.44in;
+        background: #ffffff;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 9px;
+      }
+
+      h1 {
+        font-family: "Georgia", "Times New Roman", serif;
+        font-size: 21pt;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        margin-bottom: 2px;
+      }
+
+      .headline {
+        font-size: 9.8pt;
+        color: var(--muted);
+        margin-bottom: 2px;
+      }
+
+      .contact {
+        font-size: 8.8pt;
+        color: var(--muted);
+        line-height: 1.35;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      .contact a {
+        color: var(--link);
+      }
+
+      section {
+        margin-top: 8.5px;
+      }
+
+      h2 {
+        font-size: 9pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 2px;
+        margin-bottom: 4.5px;
+      }
+
+      .summary {
+        color: var(--text);
+      }
+
+      .skills-list p {
+        margin-bottom: 1.5px;
+      }
+
+      .entry {
+        margin-bottom: 5.5px;
+      }
+
+      .entry:last-child {
+        margin-bottom: 0;
+      }
+
+      .entry-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+
+      .entry-title {
+        font-weight: 700;
+      }
+
+      .entry-sub {
+        font-weight: 400;
+        font-style: italic;
+        color: var(--muted);
+      }
+
+      .entry-date {
+        font-weight: 700;
+        white-space: nowrap;
+        font-size: 8.8pt;
+      }
+
+      ul {
+        margin-left: 16px;
+        margin-top: 2px;
+      }
+
+      li {
+        margin-bottom: 1.6px;
+      }
+
+      @page {
+        size: letter;
+        margin: 0;
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+        }
+
+        .no-print {
+          display: none !important;
+        }
+
+        .page {
+          width: auto;
+          min-height: auto;
+          margin: 0;
+          padding: 0.36in 0.44in;
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar no-print">
+      <span>
+        Edit this file anytime, then click <strong>Print / Save as PDF</strong>
+        (Paper: Letter, Margins: None, Headers/Footers: Off) to replace
+        <code>public/resume.pdf</code>.
+      </span>
+      <button type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <main class="page">
+      <header>
+        <h1>Raj Kumar Timalsina</h1>
+        <p class="headline">Full-Stack &amp; Flutter Developer</p>
+        <p class="contact">
+          <a href="mailto:rajk.timalsina05@gmail.com">rajk.timalsina05@gmail.com</a>
+          | +977 9765033186
+          <br />
+          <a href="https://timalsinarajkumar.com.np">timalsinarajkumar.com.np</a>
+          |
+          <a href="https://www.linkedin.com/in/irajkumarr">linkedin.com/in/irajkumarr</a>
+          |
+          <a href="https://github.com/irajkumarr">github.com/irajkumarr</a>
+        </p>
+      </header>
+
+      <section>
+        <h2>Summary</h2>
+        <p class="summary">
+          Full-Stack &amp; Flutter Developer with hands-on experience building
+          production mobile apps and scalable backend services using Clean
+          Architecture, BLoC/Cubit, Riverpod, Spring Boot, Node.js, and Redis.
+          Comfortable owning features end-to-end—from offline-first mobile UI
+          and real-time WebSockets to secure REST APIs and automated CI/CD
+          releases.
+        </p>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-list">
+          <p><strong>Languages:</strong> Dart, JavaScript, TypeScript, Java</p>
+          <p>
+            <strong>Mobile:</strong> Flutter, BLoC/Cubit, Riverpod, Provider,
+            Dio, Hive, FCM
+          </p>
+          <p>
+            <strong>Backend:</strong> Spring Boot, Spring AI, Node.js,
+            Express.js, NestJS, RESTful APIs, WebSockets (STOMP), Webhooks, JWT
+          </p>
+          <p>
+            <strong>Databases:</strong> PostgreSQL (pgvector), MongoDB, Redis,
+            Firebase (Firestore)
+          </p>
+          <p>
+            <strong>DevOps &amp; Tools:</strong> Git, GitHub, GitHub Actions,
+            Fastlane, Firebase App Distribution, FVM, Postman
+          </p>
+          <p>
+            <strong>Practices:</strong> Clean Architecture, CI/CD, State
+            Management, Offline Persistence, Real-Time Tracking, RAG
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Flutter Developer Intern</span>
+            <span class="entry-date">August 2026 – November 2026</span>
+          </div>
+          <div class="entry-header">
+            <span class="entry-title">DevanaSoft Pvt. Ltd. | Kathmandu, Nepal</span>
+          </div>
+          <ul>
+            <li>
+              Built production features for a networking application using
+              Flutter, Clean Architecture, and BLoC/Cubit.
+            </li>
+            <li>
+              Implemented offline-first local data persistence with Hive to keep
+              core content accessible without connectivity.
+            </li>
+            <li>
+              Configured multi-flavor environments for separate build targets
+              and standardized Flutter SDK versions with FVM.
+            </li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Flutter Developer (Part-time)</span>
+            <span class="entry-date">December 2025 – April 2026</span>
+          </div>
+          <div class="entry-header">
+            <span class="entry-title">Supreme IT Solutions | Remote</span>
+          </div>
+          <ul>
+            <li>
+              Developed cross-platform Flutter features for 3+ client
+              applications using Clean Architecture and BLoC/Cubit.
+            </li>
+            <li>
+              Integrated REST APIs with Dio and implemented JWT-based
+              authentication flows.
+            </li>
+            <li>
+              Collaborated remotely with QA engineers and team members to
+              resolve issues and support releases.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span>
+              <span class="entry-title">Ride-Sharing Platform</span> |
+              <a href="https://github.com/irajkumarr/Ride_Share_Apps">GitHub</a>
+              |
+              <span class="entry-sub"
+                >Flutter, Spring Boot, Redis GEO, WebSockets, FCM</span
+              >
+            </span>
+          </div>
+          <ul>
+            <li>
+              Architected separate rider and driver Flutter apps backed by a
+              Spring Boot REST API with a state-driven ride lifecycle (request,
+              matching, active ride, completion/cancellation).
+            </li>
+            <li>
+              Built real-time geospatial driver matching and live map tracking
+              using Redis GEO and WebSockets (STOMP).
+            </li>
+            <li>
+              Tracked active drivers and evicted stale entries using Redis
+              Sorted Sets.
+            </li>
+            <li>
+              Implemented continuous background GPS tracking via Android
+              Foreground Services and real-time ride alerts with FCM.
+            </li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span>
+              <span class="entry-title">E-Learning Platform (Learnify)</span> |
+              <a href="https://github.com/irajkumarr/Learnify-ELearning-App">GitHub</a>
+              |
+              <span class="entry-sub"
+                >Flutter, Node.js, MongoDB, Riverpod, Stripe, FCM, Fastlane</span
+              >
+            </span>
+          </div>
+          <ul>
+            <li>
+              Built a full-stack learning platform with course filtering,
+              progress tracking, and automated PDF certificate generation.
+            </li>
+            <li>
+              Integrated Stripe payment checkout and Firebase Cloud Messaging
+              for real-time course notifications.
+            </li>
+            <li>
+              Managed state with Riverpod and implemented optimistic pagination
+              for smoother scrolling and list updates.
+            </li>
+            <li>
+              Automated builds and beta distribution using GitHub Actions,
+              Fastlane, and Firebase App Distribution.
+            </li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span>
+              <span class="entry-title">AI Customer Support Helpdesk</span> |
+              <a href="https://github.com/irajkumarr/Customer-Management-System">GitHub</a> |
+              <span class="entry-sub"
+                >Flutter Web, Spring Boot, Spring AI, PostgreSQL, pgvector,
+                Gemini, Mailgun</span
+              >
+            </span>
+          </div>
+          <ul>
+            <li>
+              Built an AI-assisted helpdesk that ingests inbound emails via
+              Mailgun webhooks, creates threaded tickets, and routes requests to
+              automated replies or human escalation.
+            </li>
+            <li>
+              Implemented a RAG pipeline using Gemini embeddings and PostgreSQL
+              pgvector similarity search for grounded responses and ticket
+              classification.
+            </li>
+            <li>
+              Secured webhooks with HMAC-SHA256 signature verification, replay
+              protection, duplicate-message detection, async AI processing, and
+              a responsive Flutter Web admin dashboard.
+            </li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span>
+              <span class="entry-title">Food Delivery Application (Chulesi)</span>
+              |
+              <a href="https://github.com/irajkumarr/chulesi-foodDelivery-app-frontend">GitHub</a>
+              |
+              <span class="entry-sub"
+                >Flutter, Node.js, Express.js, MongoDB, JWT, FCM</span
+              >
+            </span>
+          </div>
+          <ul>
+            <li>
+              Designed modular REST APIs for order processing, promotional
+              logic, and user ratings.
+            </li>
+            <li>
+              Implemented product browsing, cart management, and checkout flows
+              with JWT-authenticated sessions.
+            </li>
+            <li>
+              Integrated Firebase Cloud Messaging for live order-status updates
+              and push notifications.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title"
+              >Birendra Multiple Campus | Tribhuvan University</span
+            >
+            <span class="entry-date">2022 – 2026</span>
+          </div>
+          <p>
+            Bachelor of Science in Computer Science and Information Technology
+            (BSc. CSIT)
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
